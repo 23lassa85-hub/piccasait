@@ -1,0 +1,527 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+@font-face {
+    font-family: 'Muller';
+    src: url(шрифты/Fontfabric-MullerRegular.otf);
+}
+body{
+    font-family: 'Muller' , sans-serif;
+    background-image: linear-gradient(135deg, #1C0C00 0%, #1C0700 31%, #140900 69%, #1C0C00 100%);
+    color: white;
+    line-height: 1.5;
+}
+button{
+    border: none;
+    cursor:pointer;
+    color: white;
+    border-radius: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.baseBtn {
+    background-image: linear-gradient(to right,#FFA228, #FF6432);
+    transition: 0.4 all ease;
+}
+.baseBtn:hover{
+    background: 
+        linear-gradient(#1C0700, #1C0700) padding-box,
+        linear-gradient(to right, #FFA228, #FF6432) border-box;
+    border: 2px solid transparent;
+}
+.btnOutline {
+    background: 
+        linear-gradient(#1C0700, #1C0700) padding-box,
+        linear-gradient(to right, #FFA228, #FF6432) border-box;
+    border: 2px solid transparent;
+    border-radius: 32px;
+    transition: 0.4 all ease;
+}
+.btnOutline:hover{
+    background-image: linear-gradient(to right,#FFA228, #FF6432);
+}
+a{
+    color: #A3A3A3;
+    cursor: pointer;
+    text-decoration: none;
+    transition: 0.4 all ease;
+}
+a:hover{color: #FFA228;}
+h3{font-size: 34px; font-weight: bolder;}
+h1{font-size: 70px;}
+.desc{font-size: 25px;}
+header{
+    width: 100%;
+    height: 120px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+nav{
+    width: 80%;
+    height: 50%;
+    display: flex;
+    justify-content: space-between;
+}
+nav ul{
+    width: 469px;
+    height: 33px;
+    display: flex;
+    justify-content: space-between;
+    text-align: center;
+    list-style: none;
+}
+.navButtons{
+    width: 230px;
+    height: 40px;
+    display: flex;
+    justify-content: space-between;
+    font-size: 18px;
+}
+.brandText{
+    background-image: linear-gradient(to right,#FFA228 ,#FF6432);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+button .brandText{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+button .brandText:hover{
+    background-image: none;
+    -webkit-text-fill-color:white;
+}
+nav h3{align-self: flex-end;}
+.titleRow{
+    display: flex;
+    width: 538px;
+    height: 76px;
+}
+.boltIcon{margin: 0 15px;}
+.playBtn{
+    width: 81px;
+    height: 81px;
+    border-radius: 50px;
+    position: relative;
+    top: 65px;
+    right: 205px;
+}
+.videoBlock{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    flex-direction: column;
+}
+.mediaBox{
+    width: 100%;
+    height: 214px;
+    display: flex;
+}
+.mediaBg {
+    width: 287px;
+    height: 214px;
+    position: relative;
+    right: 22px;
+}
+.heroSection{
+    width: 100%;
+    height: 900px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.heroRoot{
+    width: 80%;
+    height: 90%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.heroLeft{
+    width: 540px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.strokeArrow{
+    width: 110px;
+    height: 55px;
+    align-self: center;
+}
+.heroLeft p{
+    width: 400px;
+}
+.btnCircle{
+    width: 40px;
+    height: 40px;
+    font-size: 15px;
+}
+.btnCircle{background-image: linear-gradient(to right,#FFA228,#FF6432);}
+.ctaBtns .baseBtn, .btnOutline{
+    width: 230px;
+    height: 62px;
+    font-size: 18px;
+}
+.btnOutline{
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    position: relative;
+    right: 80px;
+    z-index: 1;
+}
+.btnOutline .brandText{width: 170px;height: 23px;}
+.btnOutline .brandText{
+    width: 70%;height: 100%;
+}
+.baseBtn{z-index: 2;}
+.ctaBtns{display: flex;}
+.titleBlock{
+    width: 100%;
+    height: 170px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-evenly;
+}
+.bigArrow{
+    align-self: flex-end;
+    position: relative;
+    right: 260px;
+}
+.heroRight{
+    width: 550px;
+    height: 650px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+.heroPizza{
+    width: 300px;
+    height: 300px;
+    align-self: flex-end;
+    position: relative;
+    top: 190px;
+    left: 85px;
+}
+.heroFries{
+    width: 290px;
+    height: 300px;
+    position: relative;
+    bottom: 210px;
+    right: 90px;
+}
+.menuSection{
+    width: 100%;
+    height: 1655px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;  
+}
+.navBar{
+    width: 80%;
+    height: 62px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.navBar button{
+    background-color: #1C0700;
+    border: none;
+    width: 230px;
+    height: 62px;
+    font-size: 24px;
+}
+.btnTap:hover{
+    background-image: linear-gradient(to right,#FFA228, #FF6432);
+}
+.cardRow{
+    width: 80%;
+    height: 600px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cardItem{
+    width: 297px;
+    height: 600px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.cardWrap{
+    width: 100%;
+    height: 460px;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+    background-color: #210A01;
+    border-radius: 30px;
+    z-index: 1;
+}
+.cardText{
+    margin-bottom: 20px;
+    width: 100%;
+    height: 315px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.cardItem img{
+    width: 190px;
+    height: 180px;
+    position: relative;
+    top: 80px;
+    z-index: 2;
+}
+.cardItem .sizeBox{
+    width: 194px;
+    height: 40px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.cardItem .sizeBox button{
+    width: 40px;
+    height: 40px;
+}
+.cardItem .optionsRow{
+    width: 194px;
+    height: 32px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.cardItem .optionsRow .countBox{
+    width: 82px;
+    height: 26px;
+    display: flex;
+    justify-content: space-between;
+}
+.countBox button{
+    width: 23px;
+    height: 23px;
+}
+.cardItem .btnOutline{width: 194px;height: 39px; font-size: 16px;}
+.cardItem .orderRow .baseBtn{width: 194px;height: 45px; font-size: 18px;}
+.baseDesc{
+    width: 85%;
+    height: 43px;
+    font-size: 15px;
+    font-weight: lighter;
+    color: #A3A3A3;
+}
+.ghostBtn{
+    color: #A3A3A3;
+    border-color: #A3A3A3;
+    background-color: #210A01;
+    border: 2px solid;
+    transition: 0.4 all ease;
+}
+.ghostBtn:hover{
+    background-color:#A3A3A3;
+    color: #210A01;
+    border-color: #210A01;
+    border: 2px solid;
+}
+.pizzaName{font-size: 25px;}
+.priceValue{font-size: 25px;}
+.popularBlock{
+    width: 80%;
+    height: 286px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-image: url(картинки/photos2.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    position: relative;
+    top: 50px;
+}
+h2{font-size: 44px; font-weight: bolder;}
+.eventSection{
+    width: 100%;
+    height: 1200px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.eventRow{
+    width: 100%;
+    height: 260px;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 20px;
+}
+.e1{background-image: url(картинки/p1.png);}
+.e2{background-image: url(картинки/p2.png);}
+.e3{background-image: url(картинки/p3.png);}
+.e4{background-image: url(картинки/p4.png);}
+.e5{background-image: url(картинки/p5.png);}
+.e6{background-image: url(картинки/p6.png);}
+.e7{background-image: url(картинки/p7.png);}
+.e1, .e2, .e3, .e4, .e5, .e6, .e7{
+    height: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    border-radius: 30px;
+    flex-grow: 1;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.eventRoot{
+    width: 80%;
+    height: 830px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    align-items: center;
+}
+.eventBox{
+    width: 90%;
+    height: 160px;
+    display: flex;
+    align-items: center;
+}
+.eventHead{
+    width: 205px;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.eventHead button{
+    width: 204px;
+    height: 38px;
+}
+.eventHead p {width: 171px; height: 80px;}
+.eventText{
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-end;
+}
+.eventText p{
+    color: #A3A3A3;
+    width: 445px;
+    height: 54px;
+    font-size: 20px;
+}
+.eventBg1, .eventBg2, .eventBg3{
+    position: absolute;
+}
+.eventBg1{
+    left: 50px;
+    top: 2990px;
+}
+.eventBg2{
+    left: 50px;
+    top: 3480px; 
+}
+.eventBg3{
+    right: 40px;
+}
+.aboutSection{
+    width: 100%;
+    height: 800px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.aboutRoot{
+    width: 80%;
+    height: 542px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.aboutLeft{
+    width: 550px;
+    height: 540px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.aboutLeft p{
+    width: 490px;
+    height: 108px;
+    color: #A3A3A3;
+    font-size: 19px;
+}
+.pizzaBlock{
+    width: 100%;
+    height: 190px;
+}
+.bottomPizzas{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+.topPizzas{
+    width: 50%;
+    height: 100%;
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+    bottom: 200px;
+    left: 55px;
+}
+.aboutRight{
+    width: 567px;
+    height: 541px;
+}
+.p1, .p2{position: absolute;}
+.p1{
+    top: 3940px;
+    right: 30px;
+}
+.p2{
+    top: 4400px;
+    right: 530px;
+}
+footer{
+    width: 100%;
+    height: 436px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.footerRoot{
+    width: 80%;
+    height: 70%;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+.footerTop{
+    width: 80%;
+    height: 200px;
+    display: flex;
+    justify-content: space-between;
+}
+.footerBrand .brandText{font-size: 30px;font-weight: bold;}
+footer ul{
+    height: 170px;
+    list-style: none;
+    line-height: 2.5;
+}
+footer p{font-size: 18px;}
+footer a{font-size: 18px;}
+.footerBottom{
+    width: 80%;
+    height: 30px;
+    font-size: 20px;
+}
